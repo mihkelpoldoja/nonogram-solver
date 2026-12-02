@@ -1,0 +1,19 @@
+﻿NOTICE
+
+This entry solves make.fun's "Build the best nonogram solver, 2 December 2026"
+bounty (nonogram-solver-01-run-20261202).
+
+engine.mjs is adapted from make.fun's nonogram-solver-01 kit engine, which is
+make.fun's own nonogram solver derived from:
+
+    nonogram-solver 2.0.0
+    https://github.com/thomasr/nonogram-solver
+    Copyright Thomas Rosenau
+    Licensed under the Apache License, Version 2.0
+
+The engine was renamed, trimmed of unused helpers and re-headed for this entry;
+the algorithm (exact line propagation, probing, backtracking search) is
+unchanged. main.ts, the budget policy and the fallback behaviour are this
+entry's own.
+
+Everything this entry runs is committed in this repository.
